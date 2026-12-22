@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>54.mc的官网入口_mc官方网址导航_template下载</title>
+<meta name="description" content="54.mc的官网入口信息页，汇总我的世界正版客户端下载、模组资源、地图存档与服务器联机指南，帮助玩家快速找到官方渠道。">
+<meta name="keywords" content="54.mc的官网入口,mc官方网址,minecraft下载,mc模组,我的世界服务器">
+<meta name="author" content="54.mc 导航站">
+<meta property="og:title" content="54.mc的官网入口">
+<meta property="og:description" content="54.mc的官网入口信息页，汇总正版客户端、模组、地图与联机指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f8a70;
+  --brand-deep:#0f5f4d;
+  --brand-soft:#d9f2ea;
+  --accent:#f2a33a;
+  --ink:#16241f;
+  --ink-2:#3d4f49;
+  --muted:#6b7c76;
+  --bg:#f3f8f6;
+  --card:#ffffff;
+  --line:#dbe7e3;
+  --shadow:0 10px 30px rgba(15,95,77,.08);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:10px;padding:.4rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep)}
+.main-nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{font-size:.95rem;color:var(--ink-2);padding:.25rem 0;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep);border-color:var(--brand);text-decoration:none}
+@media (max-width:820px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line)}
+}
+@media (min-width:821px){ .nav-toggle{display:none} }
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#0f5f4d 0%,#1f8a70 55%,#2fae8d 100%);
+  color:#f2fbf7;padding:clamp(2.2rem,6vw,4.4rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle at center,rgba(242,163,58,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;position:relative;z-index:1}
+@media (max-width:860px){ .hero-grid{grid-template-columns:1fr} }
+.hero h1{color:#fff}
+.hero p{color:#d8f0e8;max-width:56ch}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#eafaf4;font-size:.8rem;padding:.22rem .7rem;border-radius:999px;margin-bottom:1rem;
+  letter-spacing:.6px;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.65rem 1.3rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2b1a00}
+.btn-primary:hover{background:#ffb650;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2);text-decoration:none;color:#2b1a00}
+.btn-ghost{background:transparent;color:#eafaf4;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);color:#fff;text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px}
+.hero-card figcaption{font-size:.82rem;color:#d8f0e8;margin-top:.6rem}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.kicker{
+  display:inline-block;color:var(--brand-deep);font-weight:700;font-size:.82rem;
+  letter-spacing:1.2px;text-transform:uppercase;margin-bottom:.5rem;
+}
+.lead{max-width:70ch;color:var(--ink-2)}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+@media (max-width:768px){ .grid-4{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))} }
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--brand);box-shadow:0 16px 34px rgba(15,95,77,.14)}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.card .tagline{color:var(--brand-deep);font-size:.82rem;font-weight:700}
+
+/* step list */
+.steps{counter-reset:step;display:grid;gap:.9rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem 1rem 3.4rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step strong{display:block;color:var(--brand-deep)}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.1rem;
+}
+.search-box{display:flex;gap:.4rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-size:.95rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,138,112,.15)}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;
+  padding:.6rem 1rem;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;
+  transition:background .18s,border-color .18s,color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+#emptyTip{display:none;color:var(--muted);font-size:.92rem;margin:.6rem 0}
+
+/* article-like blocks */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+@media (max-width:860px){ .split{grid-template-columns:1fr} }
+.media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.note{
+  background:var(--brand-soft);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.9rem 1rem;color:var(--brand-deep);font-size:.93rem;
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;text-align:center}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .8rem}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbf9}
+.faq-q .ico{color:var(--brand);font-size:1.1rem;transition:transform .2s ease}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* engagement */
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;font-size:.82rem;color:var(--muted);margin-bottom:.6rem}
+.meta .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.act{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.86rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#e8f7f1;border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.act.saved{background:#fff4e2;border-color:var(--accent);color:#8a5a06;font-weight:700}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#f2fbf7;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer{background:#0c231d;color:#cfe6de;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:1.6rem}
+@media (max-width:768px){ .footer-grid{grid-template-columns:1fr;gap:1.2rem} }
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer a{color:#cfe6de;font-size:.92rem}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9db9b0;text-align:center}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--brand);
+  background:var(--card);color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand);color:#fff}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"54.mc的官网入口",
+  "alternateName":"54.mc 导航",
+  "url":"https://54.mc.example/",
+  "description":"54.mc的官网入口信息页，汇总我的世界正版客户端下载、模组资源、地图存档与服务器联机指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://54.mc.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">54<span>.mc</span>的官网入口</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">入口速览</a></li>
+        <li><a href="#download">客户端下载</a></li>
+        <li><a href="#mods">模组与资源</a></li>
+        <li><a href="#server">联机与服务器</a></li>
+        <li><a href="#guide">新手导引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方渠道信息 · 持续更新</span>
+        <h1>54.mc的官网入口，一站式找到我的世界正版渠道</h1>
+        <p>很多玩家在搜索「54.mc的官网入口」时，真正想要的是稳定、可信的客户端下载地址与资源获取途径。本页把分散的信息整理成清晰的指引：从启动器版本选择，到模组、光影、地图存档与多人联机，都给出可直接执行的步骤与判断标准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看下载指引</a>
+          <a class="btn btn-ghost" href="#guide">新手入门五步</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/mcblock/640/400" alt="像素风格的方块世界地形，用于示意我的世界游戏画面">
+        <figcaption>方块世界 · 从入口到联机的完整路径</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <span class="kicker">入口速览</span>
+      <h2>54.mc的官网入口承载了什么</h2>
+      <p class="lead">所谓「入口」，本质是把账号、下载和资源三条线收拢到同一个起点。一个合格的入口页应当做到三件事：来源可核验、版本说明清楚、下载后的校验方式明确。下面这张卡片清单，按照玩家最常遇到的需求排序。</p>
+      <div class="grid grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>正版启动器</h3>
+          <p class="tagline">账号与版本管理</p>
+          <p>启动器负责登录、版本切换与版本隔离。建议优先通过官方渠道获取，避免第三方打包产生的额外插件。</p>
+        </article>
+        <article class="card">
+          <h3>资源与模组</h3>
+          <p class="tagline">内容生态</p>
+          <p>模组、材质包、光影与数据包各有对应的目录规范，放错文件夹是最常见的「装了没效果」原因。</p>
+        </article>
+        <article class="card">
+          <h3>多人联机</h3>
+          <p class="tagline">服务器与域名</p>
+          <p>联机涉及端口、白名单与版本号一致，提前确认服务器版本，能省去大量反复尝试的时间。</p>
+        </article>
+      </div>
+      <div class="note" style="margin-top:1.4rem">提示：本页为整理性质的信息导航，所有下载与跳转都建议以官方公告为准；遇到来源不明的「破解版」「加速补丁」应直接跳过。</div>
+    </div>
+  </section>
+
+  <section id="download" style="background:#eaf4f0">
+    <div class="wrap">
+      <span class="kicker">客户端下载</span>
+      <h2>按设备与需求选择正确的版本</h2>
+      <p class="lead">不同平台的启动方式差异明显。桌面端以启动器为主，移动端是独立商店版本，主机平台则绑定各自的账号体系。找「54.mc的官网入口」时，先确认自己的设备与玩法目标，再决定下载哪一个版本，能避免装错后反复重装。</p>
+      <div class="split" style="margin-top:1.6rem">
+        <div>
+          <h3>桌面端：启动器优先</h3>
+          <p>桌面端的好处是版本可自由切换，正式版、快照版、测试版可以在同一启动器内并存。安装时建议选择独立目录，并把存档与资源目录放在空间充足的磁盘分区。启动前确认 Java 运行环境版本，较新版本的游戏通常需要更新的运行时；版本不匹配会直接表现为启动窗口一闪而过。</p>
+          <p>如果你打算装模组，建议先建立一个干净的「原版」测试实例，确认游戏能正常进入世界后再复制一份用于加装模组。这样出现问题时分不清是游戏本身还是模组冲突，会消耗大量排查时间。</p>
+          <h3>移动端与主机端：账号先行</h3>
+          <p>移动端版本由应用商店分发，更新节奏与桌面端不同步，因此手机与电脑之间的联机需要版本对齐。主机端则以账号订阅和跨平台设置为关键，开启跨平台后，不同设备的好友才能互相进入同一世界。无论哪种平台，先完成账号登录与实名/年龄相关设置，再谈资源下载。</p>
+        </div>
+        <figure class="media">
+          <img src="https://picsum.photos/seed/mcdownload/720/450" alt="多设备示意图，展示桌面、手机与手柄平台上的方块建造游戏">
+          <figcaption style="padding:.7rem 1rem;font-size:.84rem;color:#6b7c76">多端并行：版本号一致是联机的前提</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="mods">
+    <div class="wrap">
+      <span class="kicker">模组与资源</span>
+      <h2>资源检索与筛选，找到真正可用的内容</h2>
+      <p class="lead">资源类内容是「54.mc的官网入口」之外玩家最关心的部分。下面的卡片支持关键词搜索与标签筛选，输入模组、材质、光影、存档等词即可快速定位。所有条目仅作示例，实际使用请以对应作品的发布页说明为准。</p>
+
+      <div class="toolbar" style="margin-top:1.4rem">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索模组、材质、光影或存档…" aria-label="搜索资源">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="模组" type="button">模组</button>
+          <button class="chip" data-tag="材质" type="button">材质</button>
+          <button class="chip" data-tag="光影" type="button">光影</button>
+          <button class="chip" data-tag="存档" type="button">存档</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="resourceGrid">
+        <article class="card" data-tag="模组" data-keywords="模组 优化 帧率 性能">
+          <h3>性能优化模组</h3>
+          <p class="tagline">模组 · 桌面端</p>
+          <p>以降低渲染开销为目标，适合中低配置设备。安装后先在空旷场景对比帧率，再进入复杂地形测试稳定性。</p>
+        </article>
+        <article class="card" data-tag="材质" data-keywords="材质 像素 高清 风格">
+          <h3>高清像素材质包</h3>
+          <p class="tagline">材质 · 全平台</p>
+          <p>保留原版方块辨识度的同时提升纹理密度，适合建筑展示与截图。分辨率越高对显存要求越高，需按设备调整。</p>
+        </article>
+        <article class="card" data-tag="光影" data-keywords="光影 光照 水面 反射">
+          <h3>自然光照影包</h3>
+          <p class="tagline">光影 · 桌面端</p>
+          <p>强调昼夜过渡与水面反射，建议与对应的渲染核心搭配使用，并注意版本匹配，否则会黑屏或闪退。</p>
+        </article>
+        <article class="card" data-tag="存档" data-keywords="存档 地图 冒险 建筑">
+          <h3>冒险主题地图存档</h3>
+          <p class="tagline">存档 · 全平台</p>
+          <p>包含任务线与自定义地形，适合单人体验或小队探索。导入前请备份原存档目录，避免覆盖同名世界。</p>
+        </article>
+        <article class="card" data-tag="模组" data-keywords="模组 自动 农场 机械">
+          <h3>自动化产线模组</h3>
+          <p class="tagline">模组 · 桌面端</p>
+          <p>提供传送带、管道与加工设备，适合喜欢工程玩法的玩家。建议单独建立存档测试，避免破坏已有建筑。</p>
+        </article>
+        <article class="card" data-tag="材质" data-keywords="材质 UI 界面 透明">
+          <h3>界面精简材质</h3>
+          <p class="tagline">材质 · 全平台</p>
+          <p>压缩界面元素与字体显示，提升小屏可读性。与光影同时使用时注意加载顺序，部分资源会互相覆盖。</p>
+        </article>
+        <article class="card" data-tag="光影" data-keywords="光影 柔和 低配 移动">
+          <h3>轻量柔和光影</h3>
+          <p class="tagline">光影 · 移动端友好</p>
+          <p>面向低性能设备，削减复杂后处理效果，保留基础色彩校正。适合笔记本与掌机环境长时间游玩。</p>
+        </article>
+        <article class="card" data-tag="存档" data-keywords="存档 建筑 城市 展示">
+          <h3>城市建筑展示存档</h3>
+          <p class="tagline">存档 · 展示向</p>
+          <p>以城市街区为主体，适合学习建筑手法与截图取景。建议搭配光影与材质包使用，观感提升明显。</p>
+        </article>
+      </div>
+      <p id="emptyTip">没有匹配的资源，试试更短的关键词，或切换到「全部」标签查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="server" style="background:#eaf4f0">
+    <div class="wrap">
+      <span class="kicker">联机与服务器</span>
+      <h2>从局域网到公开服务器，三种联机路径</h2>
+      <p class="lead">很多玩家搜到「54.mc的官网入口」后，下一步就是想和朋友一起玩。联机失败的绝大多数原因集中在版本不一致、端口未开放与白名单未加入三点，按下面的路径逐一确认即可。</p>
+      <div class="split" style="margin-top:1.6rem">
+        <figure class="media">
+          <img src="https://picsum.photos/seed/mcserver/720/450" alt="方块风格的玩家聚集场景，示意多人联机服务器">
+          <figcaption style="padding:.7rem 1rem;font-size:.84rem;color:#6b7c76">联机前先对齐版本号，再核对白名单</figcaption>
+        </figure>
+        <div>
+          <h3>局域网直连</h3>
+          <p>同一网络下由房主开启世界并广播，其他玩家在多人游戏列表里自动发现。适合临时同乐，无需额外配置，但要求所有设备版本完全一致，且断开网络后房间立即消失。</p>
+          <h3>自建服务器</h3>
+          <p>需要确认服务器端核心版本与客户端版本匹配，配置文件中的端口、最大人数与白名单都要逐项检查。公网访问还要处理端口映射或使用隧道工具，安全性上建议启用自动备份与权限分级。</p>
+          <h3>加入公开服务器</h3>
+          <p>加入前先看服务器公告的版本、玩法与规则，遵守社区约定。部分服务器要求先注册账号或加入讨论群；遇到强制下载外部程序的情况应保持警惕，官方联机并不需要额外安装不明软件。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:1.8rem">
+        <div class="stat"><b>3</b><span>常见联机路径</span></div>
+        <div class="stat"><b>5</b><span>入门核心步骤</span></div>
+        <div class="stat"><b>12+</b><span>资源分类方向</span></div>
+        <div class="stat"><b>24h</b><span>信息更新周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <span class="kicker">新手导引</span>
+      <h2>第一次进入方块世界：五步走完</h2>
+      <p class="lead">如果你刚刚通过「54.mc的官网入口」找到下载渠道，下面这些步骤可以帮你少走弯路。每一步都对应一个常见卡点，按顺序完成即可。</p>
+      <div class="steps" style="margin-top:1.5rem">
+        <div class="step">
+          <strong>确认设备与账号</strong>
+          先登录账号并完成基础设置，再根据设备选择客户端。账号异常时优先处理账号问题，不要急着重装。
+        </div>
+        <div class="step">
+          <strong>建立干净实例</strong>
+          安装后先创建一个不加任何内容的实例，进入世界确认渲染与操作正常，作为后续排查的基准。
+        </div>
+        <div class="step">
+          <strong>设置目录与备份</strong>
+          把存档和资源目录放到空间充足的分区，开启定时备份。备份是应对误操作与模组冲突最有效的保险。
+        </div>
+        <div class="step">
+          <strong>按需添加资源</strong>
+          一次只加一类资源，安装后立即测试。模组之间可能存在依赖关系，缺失前置会导致启动失败并给出日志提示。
+        </div>
+        <div class="step">
+          <strong>开始联机体验</strong>
+          确认版本一致后，先局域网测试，再考虑公开服务器。记录常用服务器地址与版本，方便下次快速进入。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="article" style="background:#eaf4f0">
+    <div class="wrap">
+      <span class="kicker">玩法解析</span>
+      <h2>一篇文章看懂入口、版本与内容生态</h2>
+      <div class="post">
+        <div class="meta">
+          <span class="dot"></span><span>编辑整理</span><span>·</span><span>2026 年 12 月 3 日</span><span>·</span><span>约 6 分钟阅读</span>
+        </div>
+        <h3>入口的真正价值是「减少不确定性」</h3>
+        <p>搜索「54.mc的官网入口」的玩家，多数已经不是第一次接触这款游戏。他们真正需要的是三件确定的事情：下载来源是否可靠、版本之间有什么区别、遇到问题去哪里查。一个清晰的入口页面，应当把这三件事用最短路径讲清楚，而不是堆满广告与跳转。</p>
+        <p>版本选择上，正式版适合长期游玩，快照版适合体验新特性但可能出现存档不兼容，测试版则面向有调试需求的玩家。桌面端的优势在于可以并行管理多个实例；移动端与主机端则强调账号统一与跨平台设置。理解这一点，就不会出现「手机和电脑连不上」的困惑。</p>
+        <h3>内容生态决定了长期可玩性</h3>
+        <p>模组、材质、光影与存档构成了持续更新的内容生态。模组改变机制，材质与光影改变观感，存档提供现成的场景与任务。三者搭配时要注意加载顺序与版本匹配：材质覆盖纹理，光影接管渲染，模组注入逻辑，冲突通常表现为启动失败或进入世界后卡顿。</p>
+        <p>对新手而言，最稳妥的做法是「先原版、再单一变量」。每加一个资源就测试一次，把问题定位在具体环节，而不是在几十个模组里盲目排查。对进阶玩家而言，建立自己的资源清单与备份习惯，比任何加速工具都更有价值。</p>
+        <h3>安全与社区规范同样重要</h3>
+        <p>联机时遵守服务器规则、不使用破坏平衡的第三方程序，是对其他玩家的基本尊重。遇到要求提供账号密码、或者引导下载不明安装包的页面，应立刻停止操作。官方渠道不会以「加速」「解锁」为名要求额外授权。</p>
+        <div class="actions">
+          <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+          <button class="act" id="saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="act" id="shareBtn" type="button">📤 分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <span class="kicker">常见问题</span>
+      <h2>关于入口与下载的高频疑问</h2>
+      <p class="lead">以下问题来自玩家在寻找「54.mc的官网入口」时的真实困惑，点击标题即可展开答案。</p>
+      <div style="margin-top:1.4rem">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么搜索到的入口页面五花八门？<span class="ico">＋</span></button>
+          <div class="faq-a">因为关键词被大量采集站复用。判断方法是看页面是否提供可核验的来源说明、版本差异与校验方式，而不是只有跳转按钮和下载链接。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">客户端安装后无法启动怎么办？<span class="ico">＋</span></button>
+          <div class="faq-a">先看启动日志里最早的报错行：常见原因是运行环境版本过旧、显卡驱动过旧、或模组缺少前置依赖。把实例恢复为干净状态再逐个添加，通常能快速定位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">模组装了却没有效果？<span class="ico">＋</span></button>
+          <div class="faq-a">检查三件事：模组是否放进了对应的模组目录、加载器版本是否与模组匹配、以及启动器中是否选中了装有该模组的实例。三者任一不满足都会表现为「无变化」。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机和电脑可以一起玩吗？<span class="ico">＋</span></button>
+          <div class="faq-a">可以，但需要版本号一致，并且服务器或世界允许跨平台接入。部分服务器会为移动端单独设置接入方式，进入前请查看公告。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">存档会因为更新而损坏吗？<span class="ico">＋</span></button>
+          <div class="faq-a">跨大版本升级时存在不兼容风险，建议升级前复制一份存档。使用快照版或测试版时，最好单独使用测试存档，不要在主存档上直接实验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到要求输入账号密码的页面怎么处理？<span class="ico">＋</span></button>
+          <div class="faq-a">立即关闭。任何要求提供登录凭据、验证码或引导安装插件的页面都不可信。账号与下载都应在官方渠道完成，不要在第三方页面重复登录。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>54.mc的官网入口</h3>
+        <p style="font-size:.92rem;max-width:36ch">整理我的世界相关官方渠道信息、客户端下载指引与资源筛选方法，帮助玩家用更短时间找到可靠来源。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">入口速览</a></li>
+          <li><a href="#download">客户端下载</a></li>
+          <li><a href="#mods">模组与资源</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#mods">模组与光影</a></li>
+          <li><a href="#server">联机与服务器</a></li>
+          <li><a href="#guide">新手导引</a></li>
+          <li><a href="#article">玩法解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 54.mc 的官网入口信息整理 · 页面内容供参考，下载与使用请以官方公告为准</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=820){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#resourceGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tag=c.getAttribute('data-tag');
+      var text=(c.textContent+' '+c.getAttribute('data-keywords')).toLowerCase();
+      var tagOk=(activeTag==='all'||tag===activeTag);
+      var kwOk=(kw===''||text.indexOf(kw)>-1);
+      var show=tagOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  searchBtn.addEventListener('click',function(){applyFilter();});
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  var chips=document.querySelectorAll('#chips .chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    showToast(saved?'已加入收藏':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).then(function(){
+        showToast('分享已完成');
+      },function(){showToast('已取消分享');});
+    }else{
+      showToast('请复制页面链接后分享给好友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems=document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

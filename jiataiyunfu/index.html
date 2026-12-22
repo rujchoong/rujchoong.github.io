@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>假胎孕夫系统生子_孕夫系统设定与剧情解析_假胎孕夫生子世界观</title>
+<meta name="description" content="假胎孕夫系统生子主题站，解析假胎孕夫系统的核心设定、生子进程、角色关系与叙事玩法，提供完整世界观说明与读者互动阅读指南。">
+<meta name="keywords" content="假胎孕夫系统生子,孕夫系统,假胎设定,生子剧情,世界观解析">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="假胎孕夫系统生子_孕夫系统设定与剧情解析_假胎孕夫生子世界观">
+<meta property="og:description" content="围绕假胎孕夫系统生子展开的设定解析、生子进程、角色与玩法说明，系统呈现完整世界观。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#4b3f8f;
+  --brand-2:#6f5fd0;
+  --brand-soft:#ece9fb;
+  --accent:#d06a8a;
+  --accent-soft:#fbeaf0;
+  --ink:#1e1b33;
+  --ink-2:#4a4660;
+  --ink-3:#75708c;
+  --line:#e2dff0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(75,63,143,.10);
+  --shadow-2:0 4px 14px rgba(75,63,143,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand-soft);color:var(--ink)}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,#3c3274,#5b4cb6 60%,#7a63c9);
+  color:#fff;font-size:.82rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar strong{font-weight:600;letter-spacing:.02em}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+  color:var(--brand);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:var(--shadow-2);
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:500;transition:.2s;
+}
+nav a:hover{background:var(--brand-soft);color:var(--brand)}
+nav a.active{background:var(--brand);color:#fff}
+.nav-right{display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;
+  background:#fff;transition:.2s;
+}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px var(--brand-soft)}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink);
+  outline:none;
+}
+.search input::placeholder{color:var(--ink-3)}
+.search button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  font:inherit;font-size:.85rem;padding:.35rem .8rem;cursor:pointer;transition:.2s;
+}
+.search button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.6rem;height:2.4rem;cursor:pointer;padding:0;align-items:center;justify-content:center;
+  flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% -10%, #ded8fb 0%, rgba(222,216,251,0) 62%),
+    radial-gradient(760px 420px at 8% 108%, #fbe3ec 0%, rgba(251,227,236,0) 60%),
+    linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand);
+  font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.8rem,4.3vw,3rem);line-height:1.28;margin:.2rem 0 .9rem;
+  letter-spacing:-.01em;
+}
+h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,var(--accent-soft) 62%);
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:46rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.7rem 1.4rem;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow-2)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(75,63,143,.24);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);background:var(--brand-soft)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.1rem}
+.hero-stats div{min-width:5.5rem}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.3}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(180deg,rgba(30,27,51,0),rgba(30,27,51,.82));
+  color:#fff;font-size:.82rem;padding:2rem .9rem .7rem;
+}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-kicker{font-size:.82rem;font-weight:700;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.1rem 0 .6rem}
+.sec-desc{color:var(--ink-2);margin:0}
+h3{font-size:1.12rem;line-height:1.5;margin:0 0 .5rem}
+p{margin:0 0 1rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 概览网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.2rem;box-shadow:var(--shadow-2);transition:.24s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6cff5}
+.card .ico{
+  width:2.5rem;height:2.5rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.1rem;margin-bottom:.7rem;
+}
+.card p:last-child{margin-bottom:0}
+.card .tagline{font-size:.85rem;color:var(--accent);font-weight:600;margin-bottom:.35rem}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:.5rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.5rem 1.1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{margin-bottom:.25rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.96rem}
+.tl-item .stage{font-size:.78rem;font-weight:700;color:var(--brand-2);letter-spacing:.06em}
+
+/* 特色图文 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.feature img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:16/11;object-fit:cover}
+.feature ul{margin:0;padding-left:1.1rem;color:var(--ink-2)}
+.feature li{margin-bottom:.4rem}
+
+/* 角色卡 */
+.role-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.role{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-2);transition:.24s;display:flex;flex-direction:column;
+}
+.role:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.role img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.role-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.role-body .name{font-weight:700;font-size:1.02rem}
+.role-body .role-tag{font-size:.78rem;color:var(--brand-2);font-weight:600}
+.role-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.like-row{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  font:inherit;font-size:.85rem;padding:.3rem .75rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a8436a;font-weight:600}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-3);border-radius:999px;
+  font:inherit;font-size:.85rem;padding:.3rem .7rem;cursor:pointer;transition:.2s;
+}
+.fav-btn.on{background:#e7f5ee;border-color:var(--ok);color:var(--ok);font-weight:600}
+
+/* 标签筛选 + 内容列表 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font:inherit;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.list-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  box-shadow:var(--shadow-2);transition:.24s;display:flex;flex-direction:column;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d6cff5}
+.post .meta{font-size:.78rem;color:var(--ink-3);margin-bottom:.4rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.post .meta .badge{background:var(--brand-soft);color:var(--brand);padding:.1rem .55rem;border-radius:999px;font-weight:600}
+.post h3{margin-bottom:.4rem}
+.post p{color:var(--ink-2);font-size:.94rem;margin:0 0 .8rem}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.05rem;
+  box-shadow:var(--shadow-2);transition:.2s;
+}
+details[open]{border-color:#d6cff5}
+summary{
+  cursor:pointer;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:700;flex:0 0 auto}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#40357f,#5d4db8 55%,#8a6cc9);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.subscribe h2{color:#fff;margin-top:0}
+.subscribe p{color:#e4dffb;margin-bottom:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 12rem;min-width:0;border:0;border-radius:999px;padding:.75rem 1.1rem;
+  font:inherit;font-size:.95rem;color:var(--ink);
+}
+.sub-form button{
+  border:0;border-radius:999px;padding:.75rem 1.4rem;font:inherit;font-weight:700;
+  background:var(--accent);color:#fff;cursor:pointer;transition:.2s;
+}
+.sub-form button:hover{background:#c15a7c;transform:translateY(-1px)}
+.sub-msg{font-size:.85rem;color:#ffe1ec;margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#241f42;color:#cfc9ea;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#cfc9ea;font-size:.92rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer.site p{font-size:.9rem;color:#a9a2cc}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9590bb;
+}
+
+/* Toast + 返回顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#241f42;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(36,31,66,.34);
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+  box-shadow:var(--shadow-2);font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.28s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .role-grid{grid-template-columns:repeat(2,1fr)}
+  .list-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav#primary-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.7rem 4vw 1rem;
+  }
+  nav#primary-nav.open{display:block}
+  nav#primary-nav ul{flex-direction:column;gap:.2rem}
+  nav#primary-nav a{display:block;padding:.7rem .9rem;border-radius:10px}
+  .burger{display:flex}
+  .search input{width:7.5rem}
+  .feature{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .role-grid{grid-template-columns:1fr}
+  nav ul{gap:.25rem}
+}
+@media (max-width:480px){
+  .grid-3{grid-template-columns:1fr}
+  .topbar .wrap{font-size:.78rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <strong>假胎孕夫系统生子</strong>
+    <span>设定解析 · 进程说明 · 读者共创 · 更新至 2026 年 12 月</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="假胎孕夫系统生子 首页">
+      <span class="mark" aria-hidden="true">孕</span>
+      <span>假胎孕夫系统生子</span>
+    </a>
+
+    <nav id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#core" class="active">核心设定</a></li>
+        <li><a href="#process">生子进程</a></li>
+        <li><a href="#logic">运行逻辑</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#notes">资料库</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <form class="search" id="searchForm" role="search" aria-label="站内搜索">
+        <input id="searchInput" type="search" placeholder="搜索设定或剧情…" aria-label="搜索关键词">
+        <button type="submit">检索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">世界观总览 · 系统设定入门</span>
+        <h1 id="hero-title">假胎孕夫系统生子：从系统觉醒到<span class="hl">生子结局</span>的完整叙事</h1>
+        <p class="lead">
+          假胎孕夫系统生子是一种以“系统介入身体状态”为核心的世界观设定：宿主在不知情的日常中被系统选中，经由假胎植入、孕期模拟、阶段任务与情感博弈，最终走向生子结局。本页围绕假胎设定、孕夫系统规则、生子进程与角色关系，给出可直接用于阅读与创作的完整资料。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#core">开始阅读设定 ↓</a>
+          <a class="btn btn-ghost" href="#notes">查看资料更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>阶段进程</span></div>
+          <div><b>4</b><span>核心角色类型</span></div>
+          <div><b>18</b><span>系统任务规则</span></div>
+          <div><b>2026.12</b><span>资料修订时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70"
+             alt="夜色中的山脊与星空，隐喻假胎孕夫系统运行时的静谧氛围" loading="eager" decoding="async">
+        <figcaption>夜色叙事背景：假胎孕夫系统常在宿主深夜独处时给出第一条提示。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 核心设定 -->
+  <section id="core" class="alt" aria-labelledby="core-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Core Setting</div>
+        <h2 id="core-title">假胎孕夫系统的六项基础设定</h2>
+        <p class="sec-desc">
+          无论故事从哪一段切入，假胎孕夫系统生子的底层规则都相对稳定。理解这六项基础设定，可以快速判断一段剧情是否成立，也能解释角色为何在明知风险的情况下仍然继续推进。
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">Ⅰ</div>
+          <div class="tagline">系统介入</div>
+          <h3>宿主筛选机制</h3>
+          <p>系统并不随机降临，它优先挑选行为轨迹稳定、社交关系简单、且在近期出现情绪低谷的人。假胎孕夫系统的初次提示通常以极短文本出现，先给出一个可拒绝的选项，再逐步收紧。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">Ⅱ</div>
+          <div class="tagline">身体状态</div>
+          <h3>假胎的生理映射</h3>
+          <p>假胎并非真实胚胎，它会读取宿主状态并映射出可被感知的孕期反应：晨起反胃、体温波动、腰背酸感。假胎孕夫系统的关键在于，这些反应真实可测，却不会留下医学证据。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">Ⅲ</div>
+          <div class="tagline">进度计量</div>
+          <h3>周期与任务刻度</h3>
+          <p>系统把整个过程切成若干周期，每个周期绑定一项或多项任务。任务完成度决定后续分支，未完成则触发回调。假胎设定中的周期刻度是判断剧情节奏是否合理的重要依据。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">Ⅳ</div>
+          <div class="tagline">社交层面</div>
+          <h3>隐瞒与共谋</h3>
+          <p>孕夫系统要求宿主在特定窗口期保持现状，避免主动暴露。这一约束往往催生共谋关系：有人选择替角色圆谎，有人选择逼迫角色坦白，进而形成两难。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">Ⅴ</div>
+          <div class="tagline">情感变量</div>
+          <h3>依恋指标的浮动</h3>
+          <p>生子剧情的情感浓度来自依恋指标的浮动。系统会记录宿主与他人的接触频率、语气变化与沉默时长，并据此调整任务难度，让假胎孕夫系统的推进始终带有个人色彩。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">Ⅵ</div>
+          <div class="tagline">退出机制</div>
+          <h3>终止条件与代价</h3>
+          <p>系统允许终止，但终止意味着已产生的反应与记忆被部分回收。假胎孕夫系统生子题材中最常被讨论的正是这一点：终止是否真的能够回到原点，往往没有确定答案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生子进程时间线 -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Timeline</div>
+        <h2 id="process-title">从觉醒到生产的六个阶段</h2>
+        <p class="sec-desc">
+          一段完整的假胎孕夫系统生子剧情通常经过六个阶段。每个阶段都有独立的任务目标、情绪基调与风险点，顺序可以压缩或延长，但逻辑不能颠倒。
+        </p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="stage">阶段一 · 触发</div>
+          <h3>初次提示与选择窗口</h3>
+          <p>宿主在毫无准备的时刻看到系统界面，界面只提供“接受”与“稍后”两个选项，并附一句极简说明。此阶段的任务是试探宿主反应，同时观察其是否愿意向他人提及，假胎孕夫系统由此建立第一份行为记录。</p>
+        </article>
+        <article class="tl-item">
+          <div class="stage">阶段二 · 植入</div>
+          <h3>假胎植入与适应期</h3>
+          <p>植入过程刻意保持克制，宿主更多感知到的是轻微眩晕与连续几夜的多梦。适应期内系统开始给出发热、乏力等生理提示，假胎设定中的“反应阈值”在此阶段第一次被校准。</p>
+        </article>
+        <article class="tl-item">
+          <div class="stage">阶段三 · 适应</div>
+          <h3>日常改写与习惯迁移</h3>
+          <p>宿主必须调整作息、避开特定场合，并学会解释自己突然的疲惫。周围人开始留意到变化，一旦被追问，系统会给出临时话术提示。这一阶段是孕夫系统张力最高的潜伏期。</p>
+        </article>
+        <article class="tl-item">
+          <div class="stage">阶段四 · 冲突</div>
+          <h3>关系介入与秘密扩散</h3>
+          <p>至少有一位关键人物察觉异常并追问到底。宿主必须在坦白与隐瞒之间做选择，生子剧情的核心冲突往往在这里集中爆发。系统此时会记录宿主的选择倾向，并据此调整后续任务难度。</p>
+        </article>
+        <article class="tl-item">
+          <div class="stage">阶段五 · 临界</div>
+          <h3>周期收束与预产准备</h3>
+          <p>临近收尾，系统提示的内容由日常维护转向收束准备，宿主开始主动安排时间与关系善后。假胎孕夫系统的周期刻度在这一阶段明显加快，节奏紧绷但不失条理。</p>
+        </article>
+        <article class="tl-item">
+          <div class="stage">阶段六 · 结局</div>
+          <h3>生产与系统结算</h3>
+          <p>最终阶段处理生产与结算：假胎完成使命，宿主获得一段无法完整复述的记忆碎片。假胎孕夫系统生子题材的结局通常留白，既有释放感，也保留一丝无法解释的空缺。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 运行逻辑 -->
+  <section id="logic" class="alt" aria-labelledby="logic-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">System Logic</div>
+        <h2 id="logic-title">系统运行逻辑与判定方式</h2>
+        <p class="sec-desc">
+          想让一段假胎孕夫系统生子的剧情经得起推敲，需要先明确系统如何判定、如何反馈、何时介入。以下三条规则构成整套运行逻辑。
+        </p>
+      </div>
+
+      <div class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=70"
+               alt="清晨薄雾笼罩的山林，对应孕夫系统任务判定时安静克制的情绪"> 
+        </figure>
+        <div>
+          <h3>一、判定依据：可观测行为而非内心</h3>
+          <p>
+            系统只能读取宿主的行为与生理数据，无法真正了解其态度，因此所有任务判定都以可观测行为为准。这也解释了为什么假胎孕夫系统常常被角色评价为“机械却准确”：它会记录你多看了几次产检单，却不会记录你为何犹豫。
+          </p>
+          <h3>二、反馈节律：短提示、低频次、高信息量</h3>
+          <p>
+            系统的反馈保持极简，任务提示多为一两句话，不解释原因，只说明要求。较高频次的介入只出现在临界阶段。这种节律让孕夫系统的提示反复被角色重新解读，形成持续的叙事悬念。
+          </p>
+          <h3>三、惩罚与容错：回调代替否决</h3>
+          <p>
+            任务失败不会直接终止，而是触发回调：角色会重新经历上一周期的某个场景，直到做出不同选择。假胎设定中，回调是最具争议的机制，它让生子剧情既有缓冲，也带来循环感。
+          </p>
+          <ul>
+            <li>任务类型：日常维护、关系维护、风险规避、收束准备</li>
+            <li>反馈频次：常态低、临界高、回调期间最密集</li>
+            <li>记录方式：行为日志 + 生理读数，不支持主观留言</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section id="roles" aria-labelledby="roles-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Characters</div>
+        <h2 id="roles-title">四类常见角色设定</h2>
+        <p class="sec-desc">
+          在一段完整的假胎孕夫系统生子故事里，通常有四类角色同时存在，他们分别承担推动、质疑、陪伴与收尾的功能。以下为常见构型，可按需替换姓名与背景。
+        </p>
+      </div>
+
+      <div class="role-grid">
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70"
+               alt="神情沉稳的青年男性正面肖像，对应假胎孕夫系统宿主角色">
+          <div class="role-body">
+            <div class="role-tag">宿主</div>
+            <div class="name">接受者</div>
+            <p>被动接受假胎植入的人，行为稳定、表达克制。他在不适应与适应之间反复摇摆，是孕夫系统任务的直接执行者。</p>
+            <div class="like-row">
+              <button class="like-btn" data-likes="128">♥ 128</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=70"
+               alt="着深色衬衫的男性侧脸肖像，对应追查异常的观察者角色">
+          <div class="role-body">
+            <div class="role-tag">观察者</div>
+            <div class="name">追问者</div>
+            <p>最先察觉异常的人，习惯用细节推理而不接受含糊回答。他的追查是假胎设定中最重要的外在压力来源。</p>
+            <div class="like-row">
+              <button class="like-btn" data-likes="96">♥ 96</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70"
+               alt="侧身微笑的年轻女性肖像，对应孕夫系统中提供掩护的共谋者">
+          <div class="role-body">
+            <div class="role-tag">共谋者</div>
+            <div class="name">掩护者</div>
+            <p>选择替宿主圆谎的同伴，性格爽快、办事利落。她让生子剧情中“隐瞒”这条线得以持续的合理支撑。</p>
+            <div class="like-row">
+              <button class="like-btn" data-likes="74">♥ 74</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="role">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70"
+               alt="神情平静的年轻女性肖像，对应假胎孕夫系统后期介入的引导角色">
+          <div class="role-body">
+            <div class="role-tag">引导者</div>
+            <div class="name">收束者</div>
+            <p>后期才会现身的人物，语速慢、判断准，负责在临界阶段为宿主提供一个可控的收尾方案。</p>
+            <div class="like-row">
+              <button class="like-btn" data-likes="61">♥ 61</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资料库 + 筛选 -->
+  <section id="notes" class="alt" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Library</div>
+        <h2 id="notes-title">假胎孕夫系统生子资料库</h2>
+        <p class="sec-desc">
+          按主题筛选资料条目，也可使用顶部搜索框实时过滤。条目内容围绕设定、剧情、节奏与读者讨论四个方向展开，持续修订。
+        </p>
+      </div>
+
+      <div class="filters" role="group" aria-label="资料主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="setting">设定</button>
+        <button class="chip" data-filter="plot">剧情</button>
+        <button class="chip" data-filter="rhythm">节奏</button>
+        <button class="chip" data-filter="reader">读者</button>
+      </div>
+
+      <div class="list-grid" id="noteList">
+
+        <article class="post" data-tag="setting" data-title="假胎设定的三层结构">
+          <div class="meta"><span class="badge">设定</span><span>2026-12-01</span></div>
+          <h3>假胎设定的三层结构：表层、功能层与叙事层</h3>
+          <p>表层是孕夫系统呈现给宿主的界面与提示；功能层是周期、任务与回调机制；叙事层则是这些规则如何逼出角色的选择。三层同时成立，假胎孕夫系统生子才会显得可信。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="43">♥ 43</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="plot" data-title="冲突集中爆发的节点">
+          <div class="meta"><span class="badge">剧情</span><span>2026-11-27</span></div>
+          <h3>冲突集中爆发的节点：第四阶段为何最关键</h3>
+          <p>第四阶段是孕夫系统与外部关系正面碰撞的时期。追问者掌握线索、宿主尚未准备好坦白、系统任务却不断加压，三股力量交汇，生子剧情最容易在此定型。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="38">♥ 38</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="rhythm" data-title="回调机制与叙事节奏">
+          <div class="meta"><span class="badge">节奏</span><span>2026-11-21</span></div>
+          <h3>回调机制如何影响叙事节奏</h3>
+          <p>回调让角色重复经历上一周期场景，读者因此获得二次观察的机会。但若回调过密，假胎设定的推进感会被稀释，建议每次回调都携带一条新信息。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="29">♥ 29</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="reader" data-title="读者最常讨论的三个问题">
+          <div class="meta"><span class="badge">读者</span><span>2026-11-16</span></div>
+          <h3>读者最常讨论的三个问题</h3>
+          <p>终止后是否留下记忆、共谋者是否应承担后果、结算阶段的空白是否等于失败。这三个问题反复出现在假胎孕夫系统生子的讨论中，也构成作品的多重解读空间。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="57">♥ 57</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="setting" data-title="生理描写的合理边界">
+          <div class="meta"><span class="badge">设定</span><span>2026-11-10</span></div>
+          <h3>生理描写的合理边界</h3>
+          <p>孕夫系统的反应描写应保持克制的真实感：写感受而不写猎奇，写波动而不写堆砌。恰当的细节能让假胎设定的可信度提升，过度铺陈反而削弱沉浸。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="34">♥ 34</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="plot" data-title="隐藏剧情分支的设计思路">
+          <div class="meta"><span class="badge">剧情</span><span>2026-11-03</span></div>
+          <h3>隐藏剧情分支的设计思路</h3>
+          <p>隐藏分支通常藏在被忽略的日常行为里：一次未回复的消息、一个提前结束的对话。假胎孕夫系统会记住这些细微选择，并在后期把它们拼成一条意外路径。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="41">♥ 41</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="rhythm" data-title="如何压缩单线剧情长度">
+          <div class="meta"><span class="badge">节奏</span><span>2026-10-28</span></div>
+          <h3>如何在不损失张力的情况下压缩单线长度</h3>
+          <p>可合并二、三阶段的部分日常描写，保留反应变化与第一次被追问的场面。假胎设定中真正不可省略的是植入、冲突与结算三处，其余可按篇幅弹性调整。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="22">♥ 22</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="reader" data-title="共创投稿说明">
+          <div class="meta"><span class="badge">读者</span><span>2026-10-20</span></div>
+          <h3>共创投稿说明与选题方向</h3>
+          <p>欢迎提交假胎孕夫系统生子的设定补充、角色关系草案与结局推演。选题优先考虑能解释系统规则的思考，而非单纯的情节复述。</p>
+          <div class="post-actions">
+            <button class="like-btn" data-likes="18">♥ 18</button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem">
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn">分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">FAQ</div>
+        <h2 id="faq-title">常见问题</h2>
+        <p class="sec-desc">整理读者在阅读与创作假胎孕夫系统生子题材时最常提出的疑问，点击题目展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>假胎与现实孕育的差别在哪里？</summary>
+          <p>假胎的生理映射真实可感，但不产生医学证据，也不会真正改变宿主的生育能力。它更像一段被系统强制写入的体验周期，结束后只有部分记忆残留。</p>
+        </details>
+        <details>
+          <summary>孕夫系统可以中途终止吗？</summary>
+          <p>可以。终止会在下一个周期节点生效，已产生的反应逐步回收，但角色对某些场景的模糊印象通常难以完全清除，这也是许多讨论的焦点。</p>
+        </details>
+        <details>
+          <summary>为什么系统只给一两句提示？</summary>
+          <p>低信息量的提示会迫使宿主自行解释，从而暴露其真实态度。假胎孕夫系统的设计意图正是用最少的文字换取最多的行为数据。</p>
+        </details>
+        <details>
+          <summary>生子结局一定代表任务成功吗？</summary>
+          <p>不一定。结局只代表周期完成，系统是否达成初始目的取决于中期行为记录。因此同一处生子结局，在不同路径下可能有完全不同的含义。</p>
+        </details>
+        <details>
+          <summary>如何判断一段剧情是否符合设定？</summary>
+          <p>检查三点：是否有可观测行为作为判定依据、是否遵守周期与回调规则、是否在冲突阶段给足了关系压力。三点都成立，剧情结构就站得住。</p>
+        </details>
+        <details>
+          <summary>资料库多久更新一次？</summary>
+          <p>按季度做一次系统性修订，期间会根据读者反馈补充条目，最近一次修订时间为 2026 年 12 月。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="sub-title">订阅设定修订提醒</h2>
+          <p>留下邮箱，当假胎孕夫系统生子的设定条目或剧情解析有更新时，你会收到一封简短的修订说明。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" class="visually-hidden" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="your@email.com" autocomplete="email">
+            <button type="submit">订阅更新</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>假胎孕夫系统生子</h3>
+        <p>一个围绕孕夫系统、假胎设定与生子剧情展开的世界观资料站，收录设定解析、进程说明与读者讨论，持续修订更新。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#core">核心设定</a></li>
+          <li><a href="#process">生子进程</a></li>
+          <li><a href="#logic">运行逻辑</a></li>
+          <li><a href="#roles">角色档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#notes">资料库</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#core">假胎孕夫系统</a></li>
+          <li><a href="#process">孕夫系统生子</a></li>
+          <li><a href="#logic">假胎设定</a></li>
+          <li><a href="#roles">生子剧情</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 假胎孕夫系统生子 · 世界观资料站</span>
+      <span>本站内容为创作设定资料，修订时间 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primary-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 150, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    var liked = btn.classList.toggle('liked');
+    n = liked ? n + 1 : n - 1;
+    btn.setAttribute('data-likes', String(n));
+    btn.textContent = '♥ ' + n;
+    showToast(liked ? '已点赞，感谢你的回应' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '已收藏' : '收藏';
+    showToast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'假胎孕夫系统生子', url:url}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可直接复制链接转发给同好');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#noteList .post'));
+  var currentFilter = 'all';
+  var noteList = document.getElementById('noteList');
+  var emptyNode = null;
+
+  function applyFilter(){
+    var q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag');
+      var text = (p.getAttribute('data-title') + ' ' + p.textContent).toLowerCase();
+      var passTag = (currentFilter === 'all' || tag === currentFilter);
+      var passQ = (q === '' || text.indexOf(q) !== -1);
+      var show = passTag && passQ;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyNode){ emptyNode.remove(); emptyNode = null; }
+    if(visible === 0){
+      emptyNode = document.createElement('div');
+      emptyNode.className = 'empty';
+      emptyNode.textContent = '没有找到匹配的资料条目，试试更换关键词或切换主题筛选。';
+      noteList.appendChild(emptyNode);
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){
+      document.getElementById('notes').scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('已按“' + q + '”筛选资料条目');
+    }else{
+      showToast('请输入要检索的关键词');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applyFilter();
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 your@email.com';
+      subMsg.style.color = '#ffd6e3';
+      return;
+    }
+    subMsg.textContent = '订阅成功，设定修订提醒将发送至 ' + v;
+    subMsg.style.color = '#d6f5e4';
+    subForm.reset();
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"假胎孕夫系统生子",
+      "url":"https://example.com/",
+      "description":"围绕假胎孕夫系统生子展开的设定解析、生子进程与角色关系资料站。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"假胎孕夫系统生子",
+      "url":"https://example.com/",
+      "description":"提供孕夫系统、假胎设定与生子剧情世界观资料的内容站点。"
+    },
+    {
+      "@type":"Article",
+      "headline":"假胎孕夫系统生子：从系统觉醒到生子结局的完整叙事",
+      "description":"解析假胎孕夫系统生子的核心设定、六阶段生子进程、运行逻辑与角色构型。",
+      "inLanguage":"zh-CN",
+      "datePublished":"2026-10-12",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Organization","name":"假胎孕夫系统生子资料组"},
+      "publisher":{"@id":"https://example.com/#organization"},
+      "about":["假胎孕夫系统生子","孕夫系统","假胎设定","生子剧情"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"假胎与现实孕育的差别在哪里？",
+          "acceptedAnswer":{"@type":"Answer","text":"假胎的生理映射真实可感，但不产生医学证据，也不会真正改变宿主的生育能力，周期结束后只有部分记忆残留。"}
+        },
+        {
+          "@type":"Question",
+          "name":"孕夫系统可以中途终止吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。终止在下一个周期节点生效，已产生的反应逐步回收，但角色对部分场景的模糊印象难以完全清除。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么系统只给一两句提示？",
+          "acceptedAnswer":{"@type":"Answer","text":"低信息量提示迫使宿主自行解释，从而暴露其真实态度，这是假胎孕夫系统获取行为数据的设计意图。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

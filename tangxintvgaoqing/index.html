@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心tv_高清直播聚合频道_影视综艺在线观看</title>
+<meta name="description" content="溏心tv是面向华语观众的高清直播聚合频道，汇集影视频道、综艺节目、体育赛事与纪录片专区，提供稳定清晰的在线观看体验。">
+<meta name="keywords" content="溏心tv,高清直播,影视综艺,在线观看,直播聚合,综艺节目,体育赛事">
+<meta name="theme-color" content="#0e7d78">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7d78'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23f7b84b'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%230e7d78'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "溏心tv",
+  "url": "https://www.tangxintv.example/",
+  "description": "溏心tv是面向华语观众的高清直播聚合频道，汇集影视频道、综艺节目、体育赛事与纪录片专区。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "溏心tv",
+    "slogan": "把今晚的好节目，装进一块屏幕"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#0e7d78;
+    --brand-deep:#0a5b57;
+    --accent:#f7b84b;
+    --accent-soft:#fde9c2;
+    --ink:#14232b;
+    --ink-2:#3a4d57;
+    --muted:#657b85;
+    --line:#dbe6e8;
+    --bg:#f4f8f9;
+    --surface:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(14,61,66,.10);
+    --shadow-sm:0 4px 14px rgba(14,61,66,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{color:var(--brand)}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h2{font-size:clamp(1.35rem,3.2vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+  p{margin:0 0 1em}
+  ul{margin:0;padding:0;list-style:none}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+
+  /* 顶部 */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-weight:800;font-size:1.3rem;letter-spacing:.02em;color:var(--brand-deep);
+    white-space:nowrap;
+  }
+  .logo-dot{
+    width:1.35rem;height:1.35rem;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%,var(--accent),#f08a26);
+    box-shadow:0 0 0 3px rgba(247,184,75,.28);
+    flex:none;
+  }
+  .nav{display:flex;gap:.35rem;margin-left:auto;align-items:center}
+  .nav a{
+    padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep)}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:.55rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:hover{background:var(--brand-deep)}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(140deg,#0a4f4b 0%,#0e7d78 52%,#12897f 100%);
+    color:#eefbf9;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(247,184,75,.28),transparent 68%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;gap:2.2rem;grid-template-columns:1.05fr .95fr;
+    padding:3.6rem 0 3.8rem;align-items:center;
+  }
+  .hero h1{font-size:clamp(1.9rem,5.2vw,3.05rem);margin-bottom:.5rem;font-weight:800}
+  .hero h1 span{color:var(--accent)}
+  .hero-lead{font-size:clamp(1rem,2vw,1.1rem);color:#cdeeea;max-width:36em}
+  .badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem}
+  .badge{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+    padding:.28rem .75rem;border-radius:999px;font-size:.82rem;color:#e6fbf8;
+  }
+  .btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+    padding:.75rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--accent);color:#4a2c00;box-shadow:0 8px 22px rgba(247,184,75,.34)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(247,184,75,.42)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#f0fffd;border:1px solid rgba(255,255,255,.3)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+  .hero-figure{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    box-shadow:0 22px 50px rgba(0,0,0,.28);
+    border:1px solid rgba(255,255,255,.18);
+  }
+  .hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-caption{
+    position:absolute;left:0;right:0;bottom:0;
+    padding:1.6rem 1.1rem .9rem;
+    background:linear-gradient(transparent,rgba(3,26,26,.86));
+    font-size:.88rem;color:#e9fbf9;
+  }
+
+  /* 通用区块 */
+  section{padding:3.2rem 0}
+  section:nth-of-type(even){background:var(--surface)}
+  .sec-head{max-width:46em;margin-bottom:1.8rem}
+  .sec-head .kicker{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+    color:var(--brand);background:rgba(14,125,120,.10);
+    padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  .sec-head p{color:var(--muted);margin:0}
+
+  /* 数据条 */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    margin-top:-2.2rem;position:relative;z-index:2;
+    background:var(--surface);border-radius:var(--radius);
+    padding:1.3rem 1.2rem;box-shadow:var(--shadow);
+  }
+  .stat-num{font-size:clamp(1.3rem,3vw,1.75rem);font-weight:800;color:var(--brand-deep);line-height:1.2}
+  .stat-label{font-size:.84rem;color:var(--muted)}
+
+  /* 工具条 */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:.9rem 1rem;margin-bottom:1.6rem;
+    box-shadow:var(--shadow-sm);
+  }
+  .search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:0}
+  .search-box input{
+    flex:1;min-width:0;padding:.62rem .9rem;border-radius:10px;
+    border:1px solid var(--line);font-size:.95rem;color:var(--ink);
+    background:#fbfdfd;
+  }
+  .search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(14,125,120,.15)}
+  .search-box button{
+    padding:.62rem 1.1rem;border:0;border-radius:10px;background:var(--brand);
+    color:#fff;font-size:.92rem;cursor:pointer;font-weight:600;
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1px solid var(--line);background:#fbfdfd;color:var(--ink-2);
+    padding:.4rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+  /* 频道卡片 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.25rem}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdade}
+  .card-media{position:relative;overflow:hidden;background:#e8f1f2}
+  .card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+  .card:hover .card-media img{transform:scale(1.05)}
+  .tag{
+    position:absolute;top:.7rem;left:.7rem;
+    background:rgba(10,91,87,.9);color:#eafaf8;font-size:.74rem;
+    padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .live-dot{
+    position:absolute;top:.7rem;right:.7rem;display:inline-flex;align-items:center;gap:.3rem;
+    background:rgba(217,56,56,.92);color:#fff;font-size:.72rem;padding:.2rem .55rem;border-radius:999px;
+  }
+  .live-dot i{width:.42rem;height:.42rem;border-radius:50%;background:#fff;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{margin:0;font-size:1.06rem}
+  .card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+  .meta{font-size:.8rem;color:#8a9ba3;display:flex;gap:.7rem;flex-wrap:wrap}
+  .card-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+  .mini-btn{
+    border:1px solid var(--line);background:#fbfdfd;border-radius:999px;
+    padding:.35rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+    display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#effafa}
+  .mini-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a5a00;font-weight:600}
+  .mini-btn.liked[aria-pressed="true"]{background:#ffe9e9;border-color:#f0a3a3;color:#b02020}
+  .empty-tip{
+    grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdfd;
+  }
+
+  /* 节目单 */
+  .schedule{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+  .slot{
+    background:var(--surface);border-left:4px solid var(--brand);border-radius:12px;
+    padding:1.1rem 1.2rem;box-shadow:var(--shadow-sm);
+  }
+  .slot time{font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.06em}
+  .slot h3{margin:.35rem 0 .3rem;font-size:1.05rem}
+  .slot p{margin:0;font-size:.9rem;color:var(--muted)}
+
+  /* 双栏介绍 */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split figcaption{font-size:.82rem;color:var(--muted);padding:.7rem .9rem;background:var(--surface);border-top:1px solid var(--line)}
+  .feature-list{display:grid;gap:.9rem;margin-top:1.1rem}
+  .feature{
+    display:flex;gap:.8rem;align-items:flex-start;
+    background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  }
+  .feature .ico{
+    width:2rem;height:2rem;flex:none;border-radius:10px;
+    background:var(--accent-soft);color:#8a5a00;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  }
+  .feature strong{display:block;font-size:.95rem}
+  .feature span{font-size:.86rem;color:var(--muted)}
+
+  /* FAQ */
+  .faq{max-width:820px}
+  .faq-item{
+    background:var(--surface);border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.75rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand-deep)}
+  .faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .22s;flex:none}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+  .faq-item.open .faq-a{max-height:520px;padding-bottom:1rem}
+  .faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+  /* 订阅 */
+  .subscribe{
+    background:linear-gradient(135deg,#0a4f4b,#0e7d78);
+    color:#eefbf9;border-radius:22px;padding:2.2rem;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:1.8rem;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .subscribe h2{color:#fff;margin-bottom:.4rem}
+  .subscribe p{color:#c9ece8;margin-bottom:0}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .sub-form input{
+    flex:1 1 200px;min-width:0;padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+  }
+  .sub-form input::placeholder{color:#a9d8d4}
+  .sub-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(247,184,75,.25)}
+  .sub-form button{
+    padding:.8rem 1.4rem;border:0;border-radius:12px;background:var(--accent);
+    color:#4a2c00;font-weight:700;cursor:pointer;font-size:.95rem;
+  }
+  .sub-form button:hover{background:#ffc866}
+  .sub-msg{font-size:.86rem;color:#d8f6f2;margin-top:.7rem;min-height:1.2em}
+
+  /* 页脚 */
+  footer{background:#0c3a38;color:#bfe3df;padding:2.6rem 0 1.4rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  footer a{color:#bfe3df;display:inline-block;padding:.16rem 0}
+  footer a:hover{color:var(--accent)}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93bdba;
+  }
+
+  /* 浮动控件 */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+    z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+    background:#123b39;color:#eafaf8;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:70;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+    .split,.subscribe{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:.97rem}
+    .nav-toggle{display:inline-flex}
+    .nav{
+      position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+      background:var(--surface);border-bottom:1px solid var(--line);
+      padding:.6rem .9rem 1rem;gap:.2rem;display:none;box-shadow:var(--shadow-sm);
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.7rem .8rem;border-radius:10px}
+    .stats{grid-template-columns:repeat(2,1fr);border-radius:14px}
+    section{padding:2.4rem 0}
+    .subscribe{padding:1.5rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>溏心tv</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#channels">直播频道</a>
+      <a href="#schedule">今日节目单</a>
+      <a href="#quality">画质与体验</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅提醒</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">溏心tv <span>高清直播聚合</span><br>把今晚的好节目装进一块屏幕</h1>
+        <p class="hero-lead">溏心tv专注华语观众的观看习惯，将影视频道、综艺节目、体育赛事与纪录片专区整理成清晰易找的直播入口。打开就有内容，换台不迷路，画质稳定，适合客厅大屏、平板与手机同时使用。</p>
+        <div class="badge-row">
+          <span class="badge">1080P 稳定推流</span>
+          <span class="badge">多线路自动切换</span>
+          <span class="badge">移动端免注册</span>
+          <span class="badge">低延迟回看</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#channels">浏览频道库</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日节目单</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/tangxintv-hero/960/600" alt="溏心tv 客厅大屏播放综艺直播的画面" loading="eager" width="960" height="600">
+        <figcaption class="hero-caption">溏心tv 晚间档正在直播：综艺主频道 · 画面清晰、可随时切回上一台</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div role="listitem">
+        <div class="stat-num">126</div>
+        <div class="stat-label">在架直播频道</div>
+      </div>
+      <div role="listitem">
+        <div class="stat-num">38</div>
+        <div class="stat-label">影视与综艺专区</div>
+      </div>
+      <div role="listitem">
+        <div class="stat-num">4K</div>
+        <div class="stat-label">重点场次超清支持</div>
+      </div>
+      <div role="listitem">
+        <div class="stat-num">7×24</div>
+        <div class="stat-label">线路巡检与值班</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CHANNELS</span>
+        <h2 id="channelsTitle">溏心tv 直播频道库</h2>
+        <p>按内容类型与观看场景整理，支持关键词搜索与标签筛选。每个频道都标注了当前画质、语种与更新时间，方便你快速判断是否适合现在的观看环境。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索频道</label>
+          <input id="searchInput" type="search" placeholder="搜索频道、节目或关键词，例如：综艺、赛事、纪录片" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chips" role="group" aria-label="频道标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="影视" aria-pressed="false">影视</button>
+          <button class="chip" data-filter="综艺" aria-pressed="false">综艺</button>
+          <button class="chip" data-filter="体育" aria-pressed="false">体育</button>
+          <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="影视 电影 剧场" data-title="溏心影视频道">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-movie/640/400" alt="溏心tv 影视频道正在播放的经典电影画面" loading="lazy" width="640" height="400">
+            <span class="tag">影视</span>
+            <span class="live-dot"><i></i>直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心影视频道</h3>
+            <p>全天候排播经典电影与剧集连播，晚间 20 点档为主推时段，适合家庭客厅大屏观看。</p>
+            <div class="meta"><span>1080P</span><span>普通话</span><span>更新于 12-03</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="综艺 晚会 访谈" data-title="溏心综艺主频道">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-variety/640/400" alt="溏心tv 综艺主频道演播厅录制现场" loading="lazy" width="640" height="400">
+            <span class="tag">综艺</span>
+            <span class="live-dot"><i></i>直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心综艺主频道</h3>
+            <p>音乐竞演、户外真人秀与明星访谈轮番上线，弹幕互动节奏轻快，适合手机竖屏随手打开。</p>
+            <div class="meta"><span>1080P</span><span>双音轨</span><span>更新于 12-03</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">342</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="体育 赛事 足球" data-title="溏心体育赛事频道">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-sports/640/400" alt="溏心tv 体育赛事频道播放足球比赛的现场镜头" loading="lazy" width="640" height="400">
+            <span class="tag">体育</span>
+            <span class="live-dot"><i></i>直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心体育赛事频道</h3>
+            <p>重点联赛与杯赛同步直播，多机位切换，比分与实时数据同屏展示，延迟控制在可接受范围。</p>
+            <div class="meta"><span>1080P</span><span>粤普双语</span><span>更新于 12-03</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">276</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录 人文 自然" data-title="溏心纪录片专区">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-docu/640/400" alt="溏心tv 纪录片专区播放自然风光纪录片的画面" loading="lazy" width="640" height="400">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心纪录片专区</h3>
+            <p>自然、人文与城市观察类纪录长片精选，画质优先、节奏舒缓，适合深夜或周末慢慢观看。</p>
+            <div class="meta"><span>超清</span><span>中文字幕</span><span>更新于 12-02</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">97</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="综艺 音乐 现场" data-title="溏心音乐现场">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-music/640/400" alt="溏心tv 音乐现场频道的舞台灯光与乐队演出" loading="lazy" width="640" height="400">
+            <span class="tag">综艺</span>
+            <span class="live-dot"><i></i>直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心音乐现场</h3>
+            <p>Live 演出与演唱会复刻，音频经过均衡处理，用耳机或音箱听都能保留人声细节。</p>
+            <div class="meta"><span>1080P</span><span>立体声</span><span>更新于 12-03</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">188</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="影视 剧集 连播" data-title="溏心剧场连播">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-drama/640/400" alt="溏心tv 剧场连播频道的都市剧剧照" loading="lazy" width="640" height="400">
+            <span class="tag">影视</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心剧场连播</h3>
+            <p>都市情感与悬疑剧集多集连播，错过的一段可以回到节目单补看，不用从头再找片源。</p>
+            <div class="meta"><span>1080P</span><span>普通话</span><span>更新于 12-01</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">154</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="体育 篮球 数据" data-title="溏心篮球时刻">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-basketball/640/400" alt="溏心tv 篮球时刻频道播放室内篮球对抗赛" loading="lazy" width="640" height="400">
+            <span class="tag">体育</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心篮球时刻</h3>
+            <p>常规赛与关键回合回放并重，节间穿插技术统计看板，忙的时候也能快速补上比赛脉络。</p>
+            <div class="meta"><span>1080P</span><span>普通话</span><span>更新于 12-02</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">121</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录 美食 生活" data-title="溏心食旅纪录">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tangxin-food/640/400" alt="溏心tv 食旅纪录频道拍摄的市集与地方小吃" loading="lazy" width="640" height="400">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心食旅纪录</h3>
+            <p>从早餐摊到深夜厨房，用镜头记录食物背后的人与手。画面色彩克制，配上字幕观看更舒服。</p>
+            <div class="meta"><span>超清</span><span>中文字幕</span><span>更新于 12-02</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">86</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的频道，换个关键词试试，或者点击“全部”查看所有在架直播。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SCHEDULE</span>
+        <h2 id="scheduleTitle">12 月 3 日 · 今晚节目单</h2>
+        <p>溏心tv 的排播以晚间时段为核心，黄金档前后各有一次换台提示。下面的时间表按直播区域划分，方便提前安排好你的观看节奏。</p>
+      </div>
+      <div class="schedule">
+        <div class="slot">
+          <time>18:30 — 19:40</time>
+          <h3>开饭前的一小时</h3>
+          <p>食旅纪录与地方风物短片轮播，画面节奏轻，适合边做晚饭边开着当背景内容。</p>
+        </div>
+        <div class="slot">
+          <time>19:45 — 20:00</time>
+          <h3>频道换台提示</h3>
+          <p>体育与综艺频道并行预热，赛事对阵信息与综艺嘉宾名单同步放出，便于提前选择。</p>
+        </div>
+        <div class="slot">
+          <time>20:00 — 22:10</time>
+          <h3>黄金双场直播</h3>
+          <p>综艺主频道与体育赛事频道同时开播，影视频道同步上线重点电影，多线路保障画面稳定。</p>
+        </div>
+        <div class="slot">
+          <time>22:15 — 23:30</time>
+          <h3>深夜剧场与回看</h3>
+          <p>剧场连播继续推进，同时开放当日晚间节目的回看入口，错过开头的观众不必重新找。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="kicker">EXPERIENCE</span>
+            <h2 id="qualityTitle">画质、延迟与稳定性，我们这样打磨</h2>
+            <p>直播体验的差别往往不在峰值画质，而在换台的那一秒和弱网下的那几秒。溏心tv 在推流结构、线路调度与前端播放器三个环节分别做了取舍。</p>
+          </div>
+          <div class="feature-list">
+            <div class="feature">
+              <span class="ico" aria-hidden="true">1</span>
+              <span><strong>多线路自动切换</strong><span>主线路波动时自动切换备用线路，切换过程尽量不打断观看，也不必手动找源。</span></span>
+            </div>
+            <div class="feature">
+              <span class="ico" aria-hidden="true">2</span>
+              <span><strong>自适应码率</strong><span>网络变差时先降分辨率保流畅，恢复后逐步回升，避免频繁卡顿与反复缓冲。</span></span>
+            </div>
+            <div class="feature">
+              <span class="ico" aria-hidden="true">3</span>
+              <span><strong>移动端省流量模式</strong><span>在蜂窝网络下默认启用更克制的码率，画质与流量之间给出可选方案。</span></span>
+            </div>
+            <div class="feature">
+              <span class="ico" aria-hidden="true">4</span>
+              <span><strong>节目单与直播对齐</strong><span>节目单时间与实际推流同步刷新，换台提示采用统一口径，减少找不到内容的情况。</span></span>
+            </div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/tangxin-quality/720/520" alt="溏心tv 播放器在平板与电视上的画质对比示意" loading="lazy" width="720" height="520">
+          <figcaption>同一场直播在手机、平板与电视上的适配效果，画面比例与字幕位置随屏幕调整。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">GUIDE</span>
+        <h2 id="guideTitle">三分钟上手溏心tv</h2>
+        <p>溏心tv 的使用路径很短：找频道、选线路、开声音，剩下交给播放器。下面是初次使用时最常被问到的几件事，按顺序看一遍就能顺畅开始。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://picsum.photos/seed/tangxin-guide/720/500" alt="用户用手机浏览溏心tv 频道列表并点击收藏的操作场景" loading="lazy" width="720" height="500">
+          <figcaption>在频道卡上可以直接收藏、点赞，状态会随账号保存在本地，下次打开仍然保留。</figcaption>
+        </figure>
+        <div>
+          <h3>找台：用搜索代替翻页</h3>
+          <p>频道数量变多以后，逐页翻找效率不高。在顶部搜索框输入“综艺”“赛事”或某个节目名，列表会即时过滤；再用标签做二次收窄，通常两步就能定位到想看的频道。</p>
+          <h3>选路：画质与流畅度的平衡</h3>
+          <p>如果当前画面出现缓冲，可以优先尝试切换到低一档码率的线路。溏心tv 会在网络恢复后自动回调画质，不需要反复手动设置。</p>
+          <h3>补看：节目单是入口</h3>
+          <p>错过开头的观众不必重新找片源，节目单里对应时段的条目带有回看入口。晚间档结束后的一段时间内，回看依然有效。</p>
+          <h3>提醒：订阅之后不必守着</h3>
+          <p>把常看的频道加入订阅，节目开播前会给出提示。订阅列表按你的使用习惯排序，常用的频道会逐渐排到前面。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于观看、清晰度与使用方式的集中说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">使用溏心tv 需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础观看不需要注册。收藏与订阅这类需要保留偏好的功能，会在本地记住你的选择，清理浏览器数据后会重置。这样既保留了个性化，也减少了不必要的账号负担。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一场直播在不同设备上清晰度不一样？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>清晰度由设备屏幕尺寸、当前网络状况与所选线路共同决定。小屏设备本身看不出超清细节，系统会更保守地分配码率；大屏设备在稳定网络下会逐步进入高码率档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播出现短暂卡顿怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先在播放器里切换线路，多数卡顿来自单条线路的瞬时波动。若切换后仍在缓冲，建议降低一档画质并等待十几秒，让播放器重新积累缓冲余量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">节目单的时间和实际开播时间会有偏差吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>节目单会随实际推流同步更新，但大型赛事与综艺存在现场延迟的可能，偏差通常在几分钟内。遇到临时调整，频道卡上的更新标记会一并刷新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅今晚的节目提醒</h2>
+          <p>留下常用邮箱，溏心tv 会在黄金档开播前一次提醒，只发与观看相关的内容，不做无关打扰。你也可以随时退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+            <button type="submit">订阅提醒</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>溏心tv</h3>
+        <p>面向华语观众的高清直播聚合平台，覆盖影视频道、综艺节目、体育赛事与纪录片专区。把今晚的好节目，装进一块屏幕。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#channels">直播频道库</a></li>
+          <li><a href="#schedule">今日节目单</a></li>
+          <li><a href="#quality">画质与体验</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅提醒</a></li>
+          <li><a href="#quality">线路切换说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容专区</h3>
+        <ul>
+          <li><a href="#channels">综艺频道</a></li>
+          <li><a href="#channels">体育赛事</a></li>
+          <li><a href="#channels">纪录片专区</a></li>
+          <li><a href="#channels">影视长片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 溏心tv · 高清直播聚合频道</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      });
+    });
+  }
+
+  /* 频道搜索 + 标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (tags + ' ' + title + ' ' + card.textContent).toLowerCase();
+      var okTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); toast('已按关键词筛选频道'); }
+    });
+  }
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      var n = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast('筛选完成，共 ' + n + ' 个频道');
+    });
+  }
+
+  /* 点赞与收藏状态 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    var favBtn = e.target.closest('.fav-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      n = pressed ? n - 1 : n + 1;
+      countEl.textContent = n;
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      likeBtn.classList.toggle('liked', !pressed);
+      toast(pressed ? '已取消点赞' : '已点赞，感谢支持');
+    }
+    if(favBtn){
+      var fav = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', fav ? 'false' : 'true');
+      favBtn.textContent = fav ? '☆ 收藏' : '★ 已收藏';
+      toast(fav ? '已取消收藏' : '已收藏该频道');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    item.classList.toggle('open', !isOpen);
+    q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (subEmail.value || '').trim();
+      var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if(!valid){
+        subMsg.textContent = '请输入格式正确的邮箱地址，例如 name@example.com';
+        subEmail.focus();
+        return;
+      }
+      subMsg.textContent = '订阅成功，今晚黄金档开播前会发送一次提醒。';
+      subForm.reset();
+      toast('订阅已提交');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

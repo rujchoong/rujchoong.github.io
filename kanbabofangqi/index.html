@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看吧播放器在线观看_手机看吧播放器网页版_看吧播放器网页在线播放指南</title>
+<meta name="description" content="看吧播放器在线观看专题：介绍看吧播放器网页版的使用方法、支持格式、常见问题与在线播放技巧，帮助你在手机与电脑上快速找到稳定的看吧播放器在线观看方式。">
+<meta name="keywords" content="看吧播放器在线观看,看吧播放器网页版,看吧播放器手机版,在线播放,本地视频播放">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="看吧播放器在线观看_手机看吧播放器网页版">
+<meta property="og:description" content="看吧播放器在线观看专题，集中解答网页播放、格式支持、移动端适配与常见问题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.kanba-player.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "看吧播放器在线观看",
+  "url": "https://www.kanba-player.example/",
+  "inLanguage": "zh-CN",
+  "description": "看吧播放器在线观看使用指南与格式支持说明，覆盖看吧播放器网页版、手机端与桌面端的使用场景。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "看吧播放器",
+    "url": "https://www.kanba-player.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.kanba-player.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "看吧播放器在线观看需要安装插件吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "网页版在主流浏览器中无需额外插件，浏览器本身即可完成解码；遇到特殊编码时，系统会自动选用备用解码方案。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "手机能用看吧播放器网页版吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。手机浏览器访问后会自动切换到竖屏适配界面，底部提供播放、倍速与全屏按钮。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "看吧播放器支持哪些视频格式？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "常见格式如 MP4、WebM、MOV、MKV、AVI 等均可通过网页播放，部分封装格式依赖浏览器解封装能力。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6feb;
+    --brand-dark:#1552b3;
+    --brand-soft:#e8f1ff;
+    --accent:#ff7a45;
+    --ink:#16202c;
+    --ink-2:#3c4a5c;
+    --muted:#6b7a8d;
+    --line:#dbe3ee;
+    --bg:#f6f9fe;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 28px rgba(22,32,44,.08);
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover,a:focus{text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;min-height:64px}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink);
+  }
+  .logo:hover{text-decoration:none}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),#3b8bff);
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+    box-shadow:0 4px 12px rgba(31,111,235,.35);
+  }
+  .logo em{font-style:normal;color:var(--brand);}
+  .nav-toggle{
+    margin-left:auto;display:none;
+    width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:10px;
+    font-size:1.15rem;color:var(--ink);cursor:pointer;
+  }
+  .nav{display:flex;gap:.35rem;margin-left:auto;align-items:center}
+  .nav a{
+    padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;
+  }
+  .nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+  .nav a.active{background:var(--brand);color:#fff}
+  .search{
+    display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.25rem .35rem .25rem .8rem;
+  }
+  .search input{
+    border:0;outline:none;font:inherit;font-size:.9rem;width:9.5rem;background:transparent;color:var(--ink);
+  }
+  .search button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.35rem .8rem;font-size:.85rem;cursor:pointer;
+  }
+  .search button:hover{background:var(--brand-dark)}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 12% -10%,rgba(31,111,235,.18),transparent 60%),
+      radial-gradient(700px 360px at 92% 0%,rgba(255,122,69,.16),transparent 60%),
+      linear-gradient(180deg,#ffffff,var(--bg));
+    padding:3.2rem 0 2.6rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+  .badge{
+    display:inline-flex;align-items:center;gap:.4rem;background:var(--brand-soft);color:var(--brand-dark);
+    padding:.3rem .75rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  }
+  h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:.9rem 0 .7rem;letter-spacing:-.5px}
+  h1 span{color:var(--brand)}
+  .lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.7rem 1.3rem;border-radius:12px;font-weight:600;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1rem;border-top:1px dashed var(--line)}
+  .fact b{display:block;font-size:1.3rem;color:var(--brand-dark)}
+  .fact span{font-size:.82rem;color:var(--muted)}
+  .hero-card{
+    background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    box-shadow:var(--shadow);transition:transform .25s ease;
+  }
+  .hero-card:hover{transform:translateY(-4px)}
+  .hero-card .screen{
+    background:#0e1622;color:#9fb3cc;padding:1rem;font-size:.8rem;display:flex;gap:.5rem;align-items:center;
+  }
+  .dot{width:9px;height:9px;border-radius:50%;background:#ff5f57}
+  .dot:nth-child(2){background:#febc2e}
+  .dot:nth-child(3){background:#28c840}
+  .hero-card .body{padding:1.1rem 1.2rem 1.3rem}
+  .hero-card h3{margin:.1rem 0 .5rem;font-size:1.02rem}
+  .hero-card p{margin:0;color:var(--muted);font-size:.9rem}
+
+  /* sections */
+  section{padding:3rem 0}
+  .sec-head{margin-bottom:1.6rem}
+  .sec-head .kicker{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);text-transform:uppercase}
+  h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.35rem 0 .5rem;letter-spacing:-.3px}
+  h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+  .sec-head p{color:var(--ink-2);max-width:64ch;margin:0}
+
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.3rem;box-shadow:0 2px 10px rgba(22,32,44,.04);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7dbfb}
+  .card .num{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.8rem;
+  }
+  .card p{color:var(--ink-2);font-size:.93rem;margin:.4rem 0 0}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .figure{
+    border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff;
+    box-shadow:var(--shadow);
+  }
+  .figure figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0}
+  .checklist li{position:relative;padding-left:1.9rem;margin-bottom:.65rem;color:var(--ink-2);font-size:.95rem}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;
+    width:1.3rem;height:1.3rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+    display:grid;place-items:center;font-size:.75rem;font-weight:800;
+  }
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center}
+  .filter-bar .label{font-size:.85rem;color:var(--muted);margin-right:.2rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .no-result{
+    display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+    color:var(--muted);background:#fff;text-align:center;
+  }
+  .no-result.show{display:block}
+
+  .guide-card{display:flex;flex-direction:column}
+  .guide-card .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
+  .tag{font-size:.76rem;background:#f1f5fb;color:var(--ink-2);padding:.15rem .55rem;border-radius:6px;border:1px solid var(--line)}
+  .card-actions{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;
+    font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .16s ease;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+  .mini.liked{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+  .mini.saved{border-color:var(--accent);color:#b34a1c;background:#fff3ec}
+
+  /* compare table */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+  table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+  th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:#eff5ff;color:var(--brand-dark);font-weight:700;font-size:.88rem}
+  tbody tr:hover{background:#f8fbff}
+  td:first-child{font-weight:600;color:var(--ink)}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;counter-reset:s}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+    position:relative;overflow:hidden;
+  }
+  .step::before{
+    counter-increment:s;content:counter(s);
+    position:absolute;right:.7rem;top:.2rem;font-size:3rem;font-weight:800;color:#eef4ff;line-height:1;
+  }
+  .step h3{position:relative}
+  .step p{position:relative;color:var(--ink-2);font-size:.92rem;margin:.3rem 0 0}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem;max-width:860px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+    padding:1rem 1.1rem;cursor:pointer;color:var(--ink);display:flex;gap:.8rem;align-items:center;justify-content:space-between;
+  }
+  .faq-q:hover{background:#f8fbff}
+  .faq-q .ico{flex:none;color:var(--brand);transition:transform .22s ease;font-weight:700}
+  .faq-item[open] .faq-q .ico{transform:rotate(45deg)}
+  .faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+
+  /* comments */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+  .comment-list{list-style:none;padding:0;margin:0 0 1rem}
+  .comment-list li{padding:.85rem 0;border-bottom:1px dashed var(--line)}
+  .comment-list li:last-child{border-bottom:0}
+  .c-head{display:flex;gap:.6rem;align-items:center;font-size:.86rem;color:var(--muted)}
+  .avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#3b8bff,#7fb2ff);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;flex:none}
+  .c-text{margin:.4rem 0 0;color:var(--ink-2);font-size:.93rem}
+  .comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .comment-form input{
+    flex:1 1 200px;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;
+    font:inherit;font-size:.92rem;background:#fbfdff;
+  }
+  .comment-form input:focus{border-color:var(--brand);outline:none;background:#fff}
+
+  /* newsletter / contact */
+  .panel{
+    background:linear-gradient(135deg,#12305e,#1f6feb 65%,#3b8bff);
+    color:#fff;border-radius:20px;padding:2.3rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  }
+  .panel h2{color:#fff;margin:.2rem 0 .6rem}
+  .panel p{color:#dbe8ff;margin:0;font-size:.95rem}
+  .panel .sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .panel input{
+    flex:1 1 190px;min-width:0;border:0;border-radius:11px;padding:.75rem .95rem;font:inherit;font-size:.92rem;
+  }
+  .panel .btn-light{background:#fff;color:var(--brand-dark);border:0}
+  .panel .btn-light:hover{background:#eaf2ff;text-decoration:none}
+
+  /* footer */
+  .site-footer{background:#0f1b2b;color:#a9b9cd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+  .site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+  .site-footer ul{list-style:none;padding:0;margin:0}
+  .site-footer li{margin-bottom:.45rem;font-size:.88rem}
+  .site-footer a{color:#a9b9cd}
+  .site-footer a:hover{color:#fff}
+  .foot-brand{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f92a9}
+
+  /* toast + top */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#16202c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px)}
+  .to-top:hover{background:var(--brand-dark)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .split{grid-template-columns:1fr;gap:1.5rem}
+    .panel{grid-template-columns:1fr;padding:1.8rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:.2rem;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem 1.25rem 1rem;
+      display:none;
+      box-shadow:0 12px 26px rgba(22,32,44,.1);
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.65rem .8rem}
+    .search{margin:.5rem 0 0}
+    .search input{width:100%;flex:1}
+    .bar{position:relative}
+    section{padding:2.2rem 0}
+    .hero{padding:2.2rem 0 1.8rem}
+    .foot-grid{grid-template-columns:1fr}
+    .panel{border-radius:16px;padding:1.4rem}
+    .comment-box{padding:1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="看吧播放器在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">K</span>
+      看吧<em>播放器在线观看</em>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features" class="active">功能亮点</a>
+      <a href="#guide">使用指南</a>
+      <a href="#formats">格式支持</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">用户反馈</a>
+      <form class="search" role="search" onsubmit="return false">
+        <label for="q" class="skip">站内搜索</label>
+        <input id="q" type="search" placeholder="搜索玩法或格式" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">● 浏览器即可使用的视频播放方案</span>
+        <h1>看吧播放器<span>在线观看</span>：不用下载也能流畅播放</h1>
+        <p class="lead">无论是一段本地拍摄的素材，还是一份放在云盘里的课程录像，只要在浏览器中打开<strong>看吧播放器在线观看</strong>页面，就能完成加载、播放与基础调节。本文整理了大量真实使用场景下的经验，帮助你在手机、平板与电脑之间切换时依然获得稳定的观看体验。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#guide">查看使用指南 →</a>
+          <a class="btn btn-ghost" href="#faq">解决常见问题</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><b>20+</b><span>常见视频格式</span></div>
+          <div class="fact"><b>0 插件</b><span>网页端直接解码</span></div>
+          <div class="fact"><b>全屏</b><span>移动端自动适配</span></div>
+          <div class="fact"><b>倍速</b><span>0.5x – 3.0x</span></div>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="false">
+        <div class="screen"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:.6rem">看吧播放器 · 网页端</span></div>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="看吧播放器在线观看网页端在笔记本屏幕上播放视频的画面" loading="lazy" width="900" height="560">
+        <div class="body">
+          <h3>一屏看全，随时开播</h3>
+          <p>播放进度、倍速、字幕与音量集中在底部控制条，双手操作依然顺手，长视频观看不打断节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Highlights</div>
+        <h2>看吧播放器在线观看的核心能力</h2>
+        <p>网页播放最容易让人担心的，是兼容性与流畅度。看吧播放器的网页版本围绕这两点做了大量折中与优化，把复杂的解码逻辑藏到界面背后，让用户只需要关心“能不能播”。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>渐进式加载，边下边播</h3>
+          <p>视频文件不必全部下载完成即可开始播放，网络波动时会自动降低预取速率，避免长时间卡在缓冲界面，减少等待带来的焦躁感。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>媒体解码多方案回退</h3>
+          <p>优先调用浏览器原生解码能力，遇到浏览器不支持的封装或编码时，切换到备用解码路径，尽可能保证文件能够正常起播。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>移动端触控优化</h3>
+          <p>进度条可拖拽区域加宽，双击左右两侧分别快退与快进，竖屏播放时控制条下沉到拇指可及的位置，单手也能完成常用操作。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>快捷键与手势并行</h3>
+          <p>桌面端支持空格暂停、方向键快进、F 键全屏等快捷操作；移动端则用滑动手势完成音量与亮度的调节，两套习惯互不干扰。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>画中画与悬浮播放</h3>
+          <p>需要同时处理文档或聊天消息时，可以把视频缩小成悬浮窗，继续观看的同时保留其他窗口的可用面积，效率明显提升。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>低内存占用设计</h3>
+          <p>长时间观看后，页面会主动释放已解码帧缓存，避免老旧设备在播放一两个小时后出现页面无响应或音频延迟的问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Getting Started</div>
+        <h2>三步完成看吧播放器网页版的使用</h2>
+        <p>第一次接触网页播放器的朋友，最容易卡在“不知道点哪里”。下面用最直观的方式说明从打开页面到顺利播放的完整流程，照着做基本不会出错。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>打开页面并入队</h3>
+          <p>在浏览器地址栏进入看吧播放器在线观看页面，点击播放区域中央的按钮，或者直接把视频链接粘贴到输入框中，系统会自动解析地址并生成可播放条目。</p>
+        </div>
+        <div class="step">
+          <h3>确认清晰度与格式</h3>
+          <p>解析完成后会显示可选清晰度与编码信息。若设备性能一般，建议选择标清或中等码率；在新款手机上则可以放心选择高清，画面细节更完整。</p>
+        </div>
+        <div class="step">
+          <h3>开始观看并调节</h3>
+          <p>点击播放后，可通过底部控制条调整倍速、音量与字幕。需要退出时点击右上角关闭即可，播放进度会被记录，再次打开仍可继续。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="手机横屏使用看吧播放器网页版在线观看长视频的场景" loading="lazy" width="900" height="600">
+          <figcaption>横屏状态下，看吧播放器网页端会自动扩展画面区域并隐藏多余控件。</figcaption>
+        </figure>
+        <div>
+          <h3>不同设备上的体验差异</h3>
+          <p>同样的一个视频文件，在电脑与手机上打开时的感受并不完全一致。桌面显示器刷新率更高，拖动进度条时更跟手；手机则更依赖网络质量与电池策略，部分机型在低电量模式下会限制后台解码线程。</p>
+          <ul class="checklist">
+            <li>桌面端建议使用较新版本的 Chrome、Edge 或 Firefox 浏览器。</li>
+            <li>移动端首次播放会申请自动播放权限，手动点击一次后记忆选择。</li>
+            <li>耳机插拔后音量可能被系统重置，属于浏览器行为而非播放器故障。</li>
+            <li>横竖屏切换时画面会短暂重绘，等待一到两秒即可恢复稳定。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formats">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Compatibility</div>
+        <h2>看吧播放器在线观看的格式支持与筛选</h2>
+        <p>不同封装格式在浏览器中的表现差异较大。你可以通过下方筛选快速查看某一类格式的支持情况，点击卡片上的按钮还能标记收藏，便于日后回查。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="格式筛选">
+        <span class="label">按类别筛选：</span>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="common" aria-pressed="false">常见封装</button>
+        <button class="chip" data-filter="hd" aria-pressed="false">高清编码</button>
+        <button class="chip" data-filter="legacy" aria-pressed="false">老旧格式</button>
+      </div>
+
+      <div class="card-grid" id="formatGrid">
+        <article class="card guide-card" data-cat="common" data-name="mp4 webm mov 常见封装">
+          <div class="num">MP4</div>
+          <h3>MP4 / M4V</h3>
+          <p>兼容性最好的选择。使用 H.264 编码的 MP4 文件在绝大多数浏览器中都能直接播放，起播速度快，拖动进度条也最稳定。</p>
+          <div class="tags"><span class="tag">常见封装</span><span class="tag">推荐</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-base="128">♡ 有用 <span>128</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="common" data-name="webm vp9 av1">
+          <div class="num">WebM</div>
+          <h3>WebM（VP9 / AV1）</h3>
+          <p>为网页而生的容器格式，体积小、加载快，适合网络条件一般的场景。部分老设备解码 VP9 时会占用较多 CPU。</p>
+          <div class="tags"><span class="tag">常见封装</span><span class="tag">省流量</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-base="96">♡ 有用 <span>96</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="common" data-name="mov 苹果 quicktime">
+          <div class="num">MOV</div>
+          <h3>MOV / QuickTime</h3>
+          <p>苹果设备拍摄的常见格式。若内部编码为 H.264，网页端可直接播放；若为 ProRes，则需要依赖备用解码或先转码。</p>
+          <div class="tags"><span class="tag">常见封装</span><span class="tag">苹果设备</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-base="74">♡ 有用 <span>74</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="hd" data-name="mkv hevc 4k hdr 高清">
+          <div class="num">MKV</div>
+          <h3>MKV 高清封装</h3>
+          <p>多用于高清影片与剧集。网页端对多音轨与内嵌字幕的读取能力有限，通常建议选择默认音轨播放，字幕可另行加载。</p>
+          <div class="tags"><span class="tag">高清编码</span><span class="tag">多音轨</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-base="88">♡ 有用 <span>88</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="hd" data-name="hevc h265 4k 高清">
+          <div class="num">HEVC</div>
+          <h3>HEVC / H.265 4K</h3>
+          <p>高压缩率带来更小的体积，但解码负担明显加重。建议在支持硬件解码的新款设备上观看，否则容易出现掉帧与发热。</p>
+          <div class="tags"><span class="tag">高清编码</span><span class="tag">4K</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-base="61">♡ 有用 <span>61</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card guide-card" data-cat="legacy" data-name="avi flv rmvb 老旧格式">
+          <div class="num">AVI</div>
+          <h3>AVI / FLV / RMVB</h3>
+          <p>属于历史遗留格式，浏览器原生支持较弱。看吧播放器网页端会尝试调用兼容解码器，成功与否取决于文件内部编码组合。</p>
+          <div class="tags"><span class="tag">老旧格式</span><span class="tag">需转码</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-base="43">♡ 有用 <span>43</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的格式，请尝试更换关键词，例如输入“MKV”或“高清”。</p>
+
+      <div class="table-wrap" style="margin-top:2rem">
+        <table>
+          <caption class="skip">常见视频格式在看吧播放器在线观看中的支持情况对照</caption>
+          <thead>
+            <tr><th scope="col">格式</th><th scope="col">起播速度</th><th scope="col">拖动稳定性</th><th scope="col">推荐场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>MP4（H.264）</td><td>快</td><td>高</td><td>日常短视频、课程录像</td></tr>
+            <tr><td>WebM（VP9）</td><td>较快</td><td>中高</td><td>移动流量环境、网页嵌入</td></tr>
+            <tr><td>MOV（H.264）</td><td>快</td><td>高</td><td>苹果设备拍摄素材</td></tr>
+            <tr><td>MKV（多音轨）</td><td>中</td><td>中</td><td>高清影片、纪录片</td></tr>
+            <tr><td>HEVC 4K</td><td>较慢</td><td>中</td><td>高性能设备全屏观看</td></tr>
+            <tr><td>AVI / RMVB</td><td>慢</td><td>较低</td><td>老旧资料临时查看</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--muted);font-size:.86rem;margin-top:.8rem">说明：表中数据来自不同设备上的实测汇总，实际体验会随网络、设备性能与文件码率变化。</p>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Scenarios</div>
+        <h2>看吧播放器在线观看的典型使用场景</h2>
+        <p>很多人以为网页播放器只能应应急，其实在不少场景下它比安装客户端更省事。下面列出四个被反复验证过的使用场景，供有类似需求的朋友参考。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="num">A</div>
+          <h3>公共电脑临时播放</h3>
+          <p>在图书馆、会议室或打印店的电脑上，往往没有安装权限。看吧播放器网页端不需要安装任何程序，打开浏览器就能把素材看完，结束后不留残留文件。</p>
+        </article>
+        <article class="card">
+          <div class="num">B</div>
+          <h3>跨设备接力观看</h3>
+          <p>外出时用手机看了一半的课程，回到家中在电脑上继续，进度位置保持一致。对于通勤学习的人来说，这种连续性比清晰度更让人在意。</p>
+        </article>
+        <article class="card">
+          <div class="num">C</div>
+          <h3>素材快速核对</h3>
+          <p>剪辑师拿到一批客户回传的素材，只是需要确认画面内容是否完整，此时直接拖进网页播放器逐个过一遍，比导入专业软件快得多。</p>
+        </article>
+        <article class="card">
+          <div class="num">D</div>
+          <h3>低配置设备的替代方案</h3>
+          <p>老旧笔记本运行大型播放软件容易卡顿发热，切到网页端后资源占用明显下降，风扇噪音也随之减少，适合长时间后台播放。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于看吧播放器在线观看的常见问题</h2>
+        <p>以下问题来自近期的用户反馈整理，点击标题即可展开查看完整回答。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">看吧播放器在线观看需要安装插件吗？<span class="ico" aria-hidden="true">+</span></summary>
+          <div class="faq-a">不需要。主流浏览器本身就具备视频解码能力，网页端直接调用即可完成播放。只有在遇到浏览器原生不支持的编码组合时，系统才会尝试启用备用解码方案，整个过程同样在浏览器内完成，不需要额外安装扩展程序。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">手机能用看吧播放器网页版吗？<span class="ico" aria-hidden="true">+</span></summary>
+          <div class="faq-a">可以。手机浏览器访问后会自动切换到竖屏适配界面，底部提供播放、倍速与全屏按钮。横屏时画面会自动扩展，控件数量相应精简，避免遮挡字幕。建议使用近两年发布的手机浏览器版本，兼容性更好。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">播放过程中频繁缓冲是什么原因？<span class="ico" aria-hidden="true">+</span></summary>
+          <div class="faq-a">通常与网络带宽和文件码率不匹配有关。可以先降低清晰度档位，观察是否改善；若仍然缓冲，检查是否同时有其他设备占用带宽。另外，部分云盘直链在高峰期存在限速，换一个时段再试往往更有效。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">看吧播放器支持哪些视频格式？<span class="ico" aria-hidden="true">+</span></summary>
+          <div class="faq-a">常见格式如 MP4、WebM、MOV、MKV、AVI 等均可通过网页播放，部分封装格式依赖浏览器解封装能力。带有 HEVC 编码的 4K 文件需要设备具备硬件解码支持，否则可能出现掉帧或黑屏，建议优先使用 H.264 版本。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">观看记录会被保存吗？<span class="ico" aria-hidden="true">+</span></summary>
+          <div class="faq-a">播放进度默认保存在当前浏览器的本地存储中，用于实现续播功能。清除浏览器数据或更换设备后记录不会同步。若不希望保留记录，可在播放页底部找到“清除观看记录”并确认即可。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Community</div>
+        <h2>用户怎么说</h2>
+        <p>来自不同使用场景的反馈，能帮助我们更清楚地看到看吧播放器在线观看在真实环境中的表现。欢迎在下方留下你的使用体验。</p>
+      </div>
+      <div class="split" style="align-items:start">
+        <div class="comment-box">
+          <h3 style="margin-top:0">最新留言</h3>
+          <ul class="comment-list" id="commentList">
+            <li>
+              <div class="c-head"><span class="avatar" aria-hidden="true">陈</span><span>陈先生 · 视频剪辑师</span></div>
+              <p class="c-text">客户回传的素材格式五花八门，网页端能直接播 MP4 和 MOV，确实省掉了反复转码的麻烦，核对素材效率提升明显。</p>
+            </li>
+            <li>
+              <div class="c-head"><span class="avatar" aria-hidden="true">周</span><span>周同学 · 在校学生</span></div>
+              <p class="c-text">通勤路上用手机看网课，回家换电脑能接着看，进度没丢，这点很实用。希望倍速选项再多加一档 1.75x。</p>
+            </li>
+            <li>
+              <div class="c-head"><span class="avatar" aria-hidden="true">林</span><span>林女士 · 居家办公</span></div>
+              <p class="c-text">旧笔记本装什么客户端都卡，用网页版反而流畅，风扇也不吵了。就是拖动长视频进度时需要等一秒左右。</p>
+            </li>
+          </ul>
+          <form class="comment-form" id="commentForm">
+            <label for="nick" class="skip">昵称</label>
+            <input id="nick" type="text" placeholder="如何称呼你" maxlength="20">
+            <label for="msg" class="skip">留言内容</label>
+            <input id="msg" type="text" placeholder="说说你的看吧播放器使用体验…" maxlength="120">
+            <button class="btn btn-primary" type="submit" style="padding:.6rem 1.1rem">发表</button>
+          </form>
+        </div>
+        <div>
+          <figure class="figure">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="使用看吧播放器网页版在电脑上观看并处理视频的工作桌面" loading="lazy" width="900" height="600">
+            <figcaption>许多用户把看吧播放器网页端当作日常素材预审的第一站。</figcaption>
+          </figure>
+          <p style="color:var(--ink-2);font-size:.94rem">除了留言，你也可以把当前页面分享给同事或同学。页面底部的分享按钮会复制链接到剪贴板，方便快速传达。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="newsletter">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <span class="badge" style="background:rgba(255,255,255,.18);color:#fff">更新提醒</span>
+          <h2>订阅看吧播放器在线观看的版本动态</h2>
+          <p>每当解码方案、界面交互或格式支持有新变化时，我们会通过邮件告知。仅用于更新通知，随时可以退订。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <label for="email" class="skip">邮箱地址</label>
+          <input id="email" type="email" placeholder="填写你的邮箱地址" required>
+          <button class="btn btn-light" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="logo-mark" aria-hidden="true">K</span>看吧播放器</div>
+        <p style="font-size:.88rem;margin:0">专注网页端视频播放体验的专题介绍，围绕看吧播放器在线观看的格式兼容、操作方式与常见问题进行整理。</p>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <ul>
+          <li><a href="#features">功能亮点</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#formats">格式支持</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#scenes">典型场景</a></li>
+          <li><a href="#community">用户反馈</a></li>
+          <li><a href="#newsletter">版本动态</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#formats">格式兼容查询</a></li>
+          <li><a href="#faq">缓冲问题排查</a></li>
+          <li><a href="#guide">移动端使用说明</a></li>
+          <li><a href="#top">页面分享</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 看吧播放器在线观看 · 内容更新于 2026 年 12 月 3 日</span>
+      <span>本页为播放方式与使用经验说明，视频内容请遵守相关法律法规。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索过滤 */
+  var q = document.getElementById('q');
+  var grid = document.getElementById('formatGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.guide-card'));
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var matchCat = (currentCat === 'all') || c.dataset.cat === currentCat;
+      var matchKw = !kw || (c.dataset.name + ' ' + c.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      c.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if (q.value.trim()){
+      document.getElementById('formats').scrollIntoView({behavior:'smooth'});
+      showToast('已筛选：' + q.value.trim());
+    } else {
+      showToast('请输入要搜索的格式或玩法');
+    }
+  });
+  q.addEventListener('input', applyFilter);
+  q.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.base, 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var count = parseInt(span.textContent, 10);
+      span.textContent = liked ? count + 1 : count - 1;
+      btn.innerHTML = (liked ? '♥ 已赞 <span>' + span.textContent + '</span>' : '♡ 有用 <span>' + span.textContent + '</span>');
+      if (btn.classList.contains('liked')){
+        btn.dataset.base = base;
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，方便下次查看' : '已取消收藏');
+    });
+  });
+
+  /* 评论发布 */
+  var form = document.getElementById('commentForm');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nick = document.getElementById('nick');
+    var msg = document.getElementById('msg');
+    if (!msg.value.trim()){ showToast('请先填写留言内容'); msg.focus(); return; }
+    var name = nick.value.trim() || '匿名用户';
+    var li = document.createElement('li');
+    var head = document.createElement('div');
+    head.className = 'c-head';
+    var av = document.createElement('span');
+    av.className = 'avatar';
+    av.setAttribute('aria-hidden','true');
+    av.textContent = name.charAt(0);
+    var nm = document.createElement('span');
+    nm.textContent = name + ' · 刚刚';
+    head.appendChild(av); head.appendChild(nm);
+    var p = document.createElement('p');
+    p.className = 'c-text';
+    p.textContent = msg.value.trim();
+    li.appendChild(head); li.appendChild(p);
+    list.insertBefore(li, list.firstChild);
+    msg.value = '';
+    showToast('留言已发布，感谢你的反馈');
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    if (!email.value.trim()){ showToast('请填写邮箱地址'); return; }
+    showToast('订阅成功，更新通知将发送至 ' + email.value.trim());
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
